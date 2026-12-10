@@ -1,59 +1,74 @@
-# ==========================================
-# NODE.JS & NPM
-# ==========================================
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-package-lock.json
-
-# ==========================================
-# FIREBASE
-# ==========================================
-.firebase/
-firebase-debug.log
-.firebaserc
-
-# ==========================================
-# PYTHON (Caso tenha scripts locais)
-# ==========================================
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-venv/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtualenv — NUNCA sobe
 .venv/
+venv/
+ENV/
 env/
+.env/
+.venv/
+venv.bak/
+
+# Segredos — NUNCA sobe
 .env
 .env.local
 .env.*.local
+!.env.example
 
-# ==========================================
-# IDEs & EDITORES
-# ==========================================
-.vscode/
+# Node — package.json é documental, node_modules não sobe
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Render / logs
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea/
 *.swp
 *.swo
 *~
-.DS_Store
-Thumbs.db
 
-# ==========================================
-# BUILD & OUTPUTS
-# ==========================================
-dist/
-build/
-*.log
-
-# ==========================================
-# SISTEMA OPERACIONAL
-# ==========================================
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Testes / cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
