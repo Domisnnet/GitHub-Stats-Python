@@ -14,7 +14,9 @@
 ![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)
 ![Imagem Dashboard](public/assets/github-stats-print.png)
 
-<em>Crie e exiba um Dashboard dinâmico e automatizado com suas Estatísticas Reais do GitHub.</em>
+<p align="center">
+  <em>Crie e exiba um Dashboard dinâmico e automatizado com suas Estatísticas Reais do GitHub.</em>
+</p>  
 
 > Bem-vindo ao Repositório Oficial do **GitHub Stats**! Uma aplicação web em `Python` + `Cloud Functions` que cria uma imagem `SVG` com as estatísticas de um desenvolvedor. A aplicação consome os dados diretamente da `API do GitHub` e os renderiza em um card customizável. Ideal para aprender `Python` + `Serverless` + `API do GitHub` na prática.
 
